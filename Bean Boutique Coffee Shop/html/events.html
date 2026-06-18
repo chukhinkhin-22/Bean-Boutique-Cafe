@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Document Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Boutique | Events</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Main Navigation -->
+<nav>
+  <a href="home.html">Home</a>
+  <a href="coffee.html">Coffee Blends</a>
+  <a href="equipment.html">Equipment</a>
+  <a href="events.html" aria-current="page">Events</a>
+  <a href="cart.html">Cart</a>
+  <a href="offers.html">Offers</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<!-- Hero Header -->
+<header class="events-hero">
+  <div class="events-hero__content">
+    <p class="events-hero__eyebrow">Bean Boutique Live Sessions</p>
+    <h1>Workshops and Tastings Worth Showing Up For</h1>
+    <p class="events-hero__lead">
+      From beginner brew classes to guided flavor tastings, our monthly events
+      are designed to make every coffee lover feel at home.
+    </p>
+    <a class="events-hero__cta" href="#events-grid">Book a Seat</a>
+  </div>
+  <div class="events-hero__media">
+    <img src="Images/quoteimg.jpg" alt="Guests enjoying a coffee workshop and tasting session">
+  </div>
+  <span class="events-hero__spark spark-1" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-2" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-3" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-4" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-5" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-6" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-7" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-8" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-9" aria-hidden="true"></span>
+  <span class="events-hero__spark spark-10" aria-hidden="true"></span>
+</header>
+
+<!-- Event Category Filters -->
+<section class="events-filter-bar" aria-label="Event category filters">
+  <button class="events-filter events-filter--active" type="button" data-filter="all">All</button>
+  <button class="events-filter" type="button" data-filter="brewing">Brewing</button>
+  <button class="events-filter" type="button" data-filter="tasting">Tasting</button>
+  <button class="events-filter" type="button" data-filter="beginner">Beginner</button>
+</section>
+
+<!-- Events Collection -->
+<section class="events-collection" id="events-grid">
+  <h2 class="sr-only">Upcoming Events and Featured Sessions</h2>
+  <!-- Featured Event Card -->
+  <article class="events-featured" data-category="tasting">
+    <img src="Images/EventImg3.jpg" alt="Coffee tasting workshop table setup">
+    <div class="events-featured__content">
+      <p class="events-featured__tag">Featured Event</p>
+      <h2>Sunrise Blend Tasting Night</h2>
+      <p class="events-featured__date">Thursday, March 12 | 6:30 PM</p>
+      <p class="events-featured__copy">
+        Discover citrus and caramel notes across three brew styles with our
+        head barista. Includes a tasting journal and a take-home mini bag.
+      </p>
+      <div class="events-featured__meta">
+        <span>$24 per guest</span>
+        <span>14 seats left</span>
+      </div>
+      <a class="events-button" href="mailto:beanboutique@gmail.com?subject=Book%20Sunrise%20Blend%20Tasting%20Night">Reserve Spot</a>
+    </div>
+  </article>
+
+  <!-- Event Grid Cards -->
+  <div class="events-grid">
+    <article class="event-card" data-category="beginner">
+      <p class="event-card__tag">Beginner</p>
+      <h3>Espresso Basics Lab</h3>
+      <p class="event-card__date">Saturday, March 14 | 10:00 AM</p>
+      <p>Learn dose, tamp, and extraction in a hands-on small-group session.</p>
+      <div class="event-card__meta">
+        <span>$18</span>
+        <span>9 seats left</span>
+      </div>
+      <a class="events-button" href="mailto:beanboutique@gmail.com?subject=Book%20Espresso%20Basics%20Lab">Book Now</a>
+    </article>
+
+    <article class="event-card" data-category="brewing">
+      <p class="event-card__tag">Brewing</p>
+      <h3>Pour Over Masterclass</h3>
+      <p class="event-card__date">Sunday, March 16 | 2:00 PM</p>
+      <p>Refine bloom timing, water temperature, and pour rhythm like a pro.</p>
+      <div class="event-card__meta">
+        <span>$22</span>
+        <span>6 seats left</span>
+      </div>
+      <a class="events-button" href="mailto:beanboutique@gmail.com?subject=Book%20Pour%20Over%20Masterclass">Book Now</a>
+    </article>
+
+    <article class="event-card" data-category="tasting">
+      <p class="event-card__tag">Tasting</p>
+      <h3>Flavor Pairing Evening</h3>
+      <p class="event-card__date">Wednesday, March 19 | 7:00 PM</p>
+      <p>Pair coffee profiles with pastries and fruit for better palate memory.</p>
+      <div class="event-card__meta">
+        <span>$20</span>
+        <span>12 seats left</span>
+      </div>
+      <a class="events-button" href="mailto:beanboutique@gmail.com?subject=Book%20Flavor%20Pairing%20Evening">Book Now</a>
+    </article>
+
+    <article class="event-card" data-category="brewing">
+      <p class="event-card__tag">Brewing</p>
+      <h3>French Press Weekend Club</h3>
+      <p class="event-card__date">Saturday, March 22 | 11:30 AM</p>
+      <p>Build rich body and balanced extraction with practical grinder tips.</p>
+      <div class="event-card__meta">
+        <span>$16</span>
+        <span>11 seats left</span>
+      </div>
+      <a class="events-button" href="mailto:beanboutique@gmail.com?subject=Book%20French%20Press%20Weekend%20Club">Book Now</a>
+    </article>
+  </div>
+</section>
+
+<!-- Monthly Timeline -->
+<section class="events-timeline">
+  <h2>Monthly Event Flow</h2>
+  <div class="events-timeline__list">
+    <article class="events-timeline__item">
+      <p class="events-timeline__date">March 12</p>
+      <h3>Sunrise Blend Tasting Night</h3>
+      <p>Guided tasting and flavor notes with our featured seasonal beans.</p>
+    </article>
+
+    <article class="events-timeline__item">
+      <p class="events-timeline__date">March 16</p>
+      <h3>Pour Over Masterclass</h3>
+      <p>Precision brewing and recipe building for consistent home results.</p>
+    </article>
+
+    <article class="events-timeline__item">
+      <p class="events-timeline__date">March 22</p>
+      <h3>Community Brew Meet</h3>
+      <p>Open table session to share techniques and discover new favorites.</p>
+    </article>
+  </div>
+</section>
+
+<!-- Registration + Map -->
+<section class="events-register-map">
+  <!-- Quick Registration Form -->
+  <div class="events-register">
+    <h2>Quick Registration</h2>
+    <p>Send your details and we will confirm your seat by email.</p>
+    <form class="events-form" action="mailto:beanboutique@gmail.com" method="post" enctype="text/plain">
+      <label class="sr-only" for="eventFirstName">First Name</label>
+      <input id="eventFirstName" name="firstName" placeholder="First Name" required>
+
+      <label class="sr-only" for="eventLastName">Last Name</label>
+      <input id="eventLastName" name="lastName" placeholder="Last Name" required>
+
+      <label class="sr-only" for="eventEmail">Email</label>
+      <input id="eventEmail" name="email" type="email" placeholder="Email" required>
+      <button type="submit">Sign Up</button>
+    </form>
+  </div>
+
+  <!-- Location Map -->
+  <div class="events-map">
+    <h2>Find Us Here</h2>
+    <iframe
+      title="Bean Boutique location map"
+      src="https://www.google.com/maps?q=123%20Cherry%20Street%2C%20New%20York%2C%20NY%2012345&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- CTA Strip -->
+<section class="events-cta-strip">
+  <h2>Reserve your spot today</h2>
+  <a href="mailto:beanboutique@gmail.com?subject=Event%20Booking%20Inquiry">Book via Email</a>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h2>Bean Boutique</h2>
+      <p><a href="about.html">About us</a></p>
+    </div>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>Location</h3>
+        <p>123 Cherry Street</p>
+        <p>New York, NY 12345</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>email@beanboutique.com</p>
+        <p>(555) 555-5555</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Navigation Script -->
+<script src="nav.js"></script>
+<!-- Event Filter Interactions -->
+<script>
+  // Filter controls and event cards
+  const eventFilters = document.querySelectorAll(".events-filter");
+  const eventItems = document.querySelectorAll("[data-category]");
+
+  // Filter click behavior
+  eventFilters.forEach((button) => {
+    button.addEventListener("click", function () {
+      const filter = this.dataset.filter;
+
+      eventFilters.forEach((item) => item.classList.remove("events-filter--active"));
+      this.classList.add("events-filter--active");
+
+      eventItems.forEach((eventCard) => {
+        const showCard = filter === "all" || eventCard.dataset.category === filter;
+        eventCard.classList.toggle("is-hidden", !showCard);
+      });
+    });
+  });
+</script>
+
+</body>
+</html>

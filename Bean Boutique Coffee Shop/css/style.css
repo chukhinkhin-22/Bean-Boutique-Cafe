@@ -1,0 +1,77 @@
+﻿@import "../style.css";
+
+/* Coffee page enhancements (keeps the same theme as index/style.css) */
+
+.equipment-header h1 {
+  display: inline-block;
+  width: fit-content;
+  max-width: none;
+}
+
+.equipment-header {
+  text-align: center;
+}
+
+#searchBox {
+  margin: 0 0 30px;
+  padding: 12px 14px;
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid #A3B183;
+  background: #f4f5f3;
+  color: #634432;
+  font-family: "Poppins", sans-serif;
+  font-size: 1rem;
+  box-sizing: border-box;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+#searchBox::placeholder {
+  color: #634432;
+  opacity: 0.7;
+}
+
+#searchBox:focus {
+  outline: none;
+  border-color: #2E3641;
+  box-shadow: 0 0 0 3px rgba(46,54,65,0.25);
+}
+
+#coffeeList .card {
+  color: #634432;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#coffeeList .card h3 {
+  margin-top: 0;
+}
+
+#coffeeList .card p {
+  margin: 0;
+}
+
+#coffeeList .card button {
+  margin-top: auto;
+  align-self: flex-start;
+}
+
+/* Image styling for when real images are added */
+#coffeeList .card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  #searchBox {
+    font-size: 0.95rem;
+  }
+
+  #coffeeList .card img {
+    height: 160px;
+  }
+}

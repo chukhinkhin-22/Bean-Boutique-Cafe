@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Document Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Boutique | About Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Main Navigation -->
+<nav>
+  <a href="home.html">Home</a>
+  <a href="coffee.html">Coffee Blends</a>
+  <a href="equipment.html">Equipment</a>
+  <a href="events.html">Events</a>
+  <a href="cart.html">Cart</a>
+  <a href="offers.html">Offers</a>
+  <a href="about.html" aria-current="page">About Us</a>
+</nav>
+
+<!-- About Page Content -->
+<main class="about-page">
+  <!-- About Hero -->
+  <section class="about-hero">
+    <div class="about-hero__intro">
+      <p class="about-eyebrow">About Bean Boutique</p>
+      <h1>Crafted coffee, meaningful moments.</h1>
+      <p>
+        Bean Boutique is a neighborhood coffee house built on quality, care, and
+        genuine connection. We source beans responsibly, roast with precision,
+        and serve each cup with a warm welcome.
+      </p>
+      <p>
+        From quiet weekday mornings to weekend workshops, our mission is simple:
+        create a space where people feel inspired, comfortable, and at home.
+      </p>
+      <div class="about-stats" role="group" aria-label="Bean Boutique highlights">
+        <article class="about-stats__item">
+          <h2 class="sr-only">Years Serving</h2>
+          <strong>8+</strong>
+          <span>Years serving our community</span>
+        </article>
+        <article class="about-stats__item">
+          <h2 class="sr-only">Seasonal Blends</h2>
+          <strong>30</strong>
+          <span>Specialty blends each season</span>
+        </article>
+        <article class="about-stats__item">
+          <h2 class="sr-only">Ethical Sourcing</h2>
+          <strong>100%</strong>
+          <span>Ethically sourced coffee beans</span>
+        </article>
+      </div>
+      <a class="about-hero__cta" href="coffee.html">Explore Our Coffee</a>
+    </div>
+
+    <div class="about-hero__media">
+      <img src="./Images/aboutus.jpg" alt="Bean Boutique coffee bar interior">
+      <div class="about-hero__note">
+        <h2>Our Promise</h2>
+        <p>Great coffee should feel personal, consistent, and memorable.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Values -->
+  <section class="about-values" aria-labelledby="values-heading">
+    <div class="about-values__head">
+      <p class="about-eyebrow">What We Stand For</p>
+      <h2 id="values-heading">Values that shape every cup</h2>
+    </div>
+    <div class="about-values__grid">
+      <article class="about-value-card">
+        <h3>Quality Without Compromise</h3>
+        <p>
+          We select premium beans, test every roast batch, and train our team to
+          deliver consistently excellent flavor.
+        </p>
+      </article>
+      <article class="about-value-card">
+        <h3>Community First</h3>
+        <p>
+          Bean Boutique is designed to bring people together through conversation,
+          workshops, and a welcoming daily ritual.
+        </p>
+      </article>
+      <article class="about-value-card">
+        <h3>Thoughtful Sustainability</h3>
+        <p>
+          We partner with responsible producers and continuously reduce waste in
+          packaging, operations, and equipment choices.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="about-contact" aria-labelledby="contact-heading">
+    <div class="about-contact__text">
+      <p class="about-eyebrow">Get In Touch</p>
+      <h2 id="contact-heading">Let us know how we can help</h2>
+      <p>
+        Interested in partnerships, private events, or coffee workshops? Share
+        your details and we will get back to you shortly.
+      </p>
+    </div>
+
+    <form class="about-contact__form" action="#" method="post">
+      <div class="about-contact__row">
+        <label for="first-name">First Name</label>
+        <input id="first-name" type="text" name="first_name" placeholder="Your first name" required>
+      </div>
+
+      <div class="about-contact__row">
+        <label for="last-name">Last Name</label>
+        <input id="last-name" type="text" name="last_name" placeholder="Your last name" required>
+      </div>
+
+      <div class="about-contact__row">
+        <label for="email">Email</label>
+        <input id="email" type="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="about-contact__row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell us what you need" required></textarea>
+      </div>
+
+      <label class="about-contact__check" for="updates">
+        <input id="updates" type="checkbox" name="updates">
+        I would like to receive news and offers from Bean Boutique.
+      </label>
+
+      <button type="submit" class="about-contact__submit">Send Message</button>
+    </form>
+  </section>
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h2>Bean Boutique</h2>
+      <p><a href="about.html">About us</a></p>
+    </div>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>Location</h3>
+        <p>123 Cherry Street</p>
+        <p>New York, NY 12345</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>email@beanboutique.com</p>
+        <p>(555) 555-5555</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Navigation Script -->
+<script src="nav.js"></script>
+</body>
+</html>

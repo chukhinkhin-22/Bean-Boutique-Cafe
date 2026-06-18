@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Document Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brewing Equipment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Main Navigation -->
+<nav>
+  <a href="home.html">Home</a>
+  <a href="coffee.html">Coffee Blends</a>
+  <a href="equipment.html" aria-current="page">Equipment</a>
+  <a href="events.html">Events</a>
+  <a href="cart.html">Cart</a>
+  <a href="offers.html">Offers</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<!-- Hero Header -->
+<header class="coffee-selection equipment-selection">
+  <div class="hero-text">
+    <h1>Brewing Equipment</h1>
+    <p>Everything you need to create cafe magic at home.</p>
+  </div>
+</header>
+
+<!-- Equipment Catalog + Filters -->
+<section id="equipment-tools" class="coffee-catalog equipment-catalog">
+  <h2 class="sr-only">Equipment Product Catalog</h2>
+  <!-- Category Filter Buttons -->
+  <div class="equipment-filters" role="group" aria-label="Equipment category filters">
+    <button class="equipment-filter equipment-filter--active" type="button" data-filter="all">All Tools</button>
+    <button class="equipment-filter" type="button" data-filter="espresso">Espresso</button>
+    <button class="equipment-filter" type="button" data-filter="manual">Manual Brew</button>
+    <button class="equipment-filter" type="button" data-filter="grinder">Grinders</button>
+  </div>
+
+  <!-- Equipment Product Grid -->
+  <div class="card-grid equipment-tools-grid">
+    <div class="card" data-category="espresso">
+      <img src="Images/Expresso%20Machine.jpg" alt="Espresso machine on counter">
+      <h3>Espresso Machine</h3>
+      <p><b>Best for:</b> Rich cafe-style espresso shots.</p>
+      <p><b>Tip:</b> Use fresh ground beans for the smoothest crema.</p>
+      <p class="equipment-card__meta">
+        <span class="equipment-card__price">$249</span>
+        <span class="equipment-card__stock">In stock</span>
+      </p>
+      <div class="equipment-card__actions">
+        <button class="equipment-add" type="button" data-product="Espresso Machine">Add to Cart</button>
+        <button class="equipment-quick" type="button" data-product="Espresso Machine">Quick View</button>
+      </div>
+    </div>
+
+    <div class="card" data-category="manual">
+      <img src="Images/French%20Press.jpg" alt="French press brewing coffee">
+      <h3>French Press</h3>
+      <p><b>Best for:</b> Bold and full-bodied coffee.</p>
+      <p><b>Tip:</b> Steep for 4 minutes before pressing slowly.</p>
+      <p class="equipment-card__meta">
+        <span class="equipment-card__price">$42</span>
+        <span class="equipment-card__stock">In stock</span>
+      </p>
+      <div class="equipment-card__actions">
+        <button class="equipment-add" type="button" data-product="French Press">Add to Cart</button>
+        <button class="equipment-quick" type="button" data-product="French Press">Quick View</button>
+      </div>
+    </div>
+
+    <div class="card" data-category="manual">
+      <img src="Images/Pour%20Over%20Kit.jpg" alt="Pour over brewing kit">
+      <h3>Pour Over Kit</h3>
+      <p><b>Best for:</b> Clean, delicate flavours.</p>
+      <p><b>Tip:</b> Pour in slow circles for an even extraction.</p>
+      <p class="equipment-card__meta">
+        <span class="equipment-card__price">$58</span>
+        <span class="equipment-card__stock">In stock</span>
+      </p>
+      <div class="equipment-card__actions">
+        <button class="equipment-add" type="button" data-product="Pour Over Kit">Add to Cart</button>
+        <button class="equipment-quick" type="button" data-product="Pour Over Kit">Quick View</button>
+      </div>
+    </div>
+
+    <div class="card" data-category="grinder">
+      <img src="Images/coffee%20grinder.jpg" alt="Coffee grinder with beans">
+      <h3>Coffee Grinder</h3>
+      <p><b>Best for:</b> Freshness and flavour control.</p>
+      <p><b>Tip:</b> Match grind size to your brew method.</p>
+      <p class="equipment-card__meta">
+        <span class="equipment-card__price">$69</span>
+        <span class="equipment-card__stock">In stock</span>
+      </p>
+      <div class="equipment-card__actions">
+        <button class="equipment-add" type="button" data-product="Coffee Grinder">Add to Cart</button>
+        <button class="equipment-quick" type="button" data-product="Coffee Grinder">Quick View</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Quick Compare Table -->
+<section class="equipment-compare">
+  <h2>Quick Compare</h2>
+  <div class="equipment-compare__table-wrap">
+    <table class="equipment-compare__table">
+      <thead>
+        <tr>
+          <th>Tool</th>
+          <th>Brew Style</th>
+          <th>Prep Time</th>
+          <th>Skill Level</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Espresso Machine</td>
+          <td>Concentrated shots</td>
+          <td>2-4 min</td>
+          <td>Intermediate</td>
+        </tr>
+        <tr>
+          <td>French Press</td>
+          <td>Full-bodied immersion</td>
+          <td>5-6 min</td>
+          <td>Beginner</td>
+        </tr>
+        <tr>
+          <td>Pour Over Kit</td>
+          <td>Clean filter brew</td>
+          <td>4-5 min</td>
+          <td>Intermediate</td>
+        </tr>
+        <tr>
+          <td>Coffee Grinder</td>
+          <td>Prep companion</td>
+          <td>1-2 min</td>
+          <td>Beginner</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Equipment FAQ -->
+<section class="equipment-faq">
+  <h2>Equipment FAQ</h2>
+  <details>
+    <summary>Which grinder setting should I use for French Press?</summary>
+    <p>Use a coarse grind. It reduces sediment and helps keep the cup smooth after steeping.</p>
+  </details>
+  <details>
+    <summary>Do I need a scale for pour over brewing?</summary>
+    <p>Yes. A small scale improves consistency by helping you repeat water ratio and brew time.</p>
+  </details>
+  <details>
+    <summary>How often should I descale an espresso machine?</summary>
+    <p>Typically every 1-3 months based on water hardness and usage. Follow your machine manual.</p>
+  </details>
+</section>
+
+<!-- Equipment Quick View Modal -->
+<div class="equipment-modal" id="equipmentQuickView" aria-hidden="true">
+  <div class="equipment-modal__box" role="dialog" aria-modal="true" aria-labelledby="equipmentModalTitle">
+    <button class="equipment-modal__close" type="button" aria-label="Close quick view">&times;</button>
+    <img id="equipmentModalImage" src="Images/Expresso%20Machine.jpg" alt="Selected equipment preview">
+    <h3 id="equipmentModalTitle">Equipment Quick View</h3>
+    <p id="equipmentModalBest"></p>
+    <p id="equipmentModalTip"></p>
+    <ul id="equipmentModalSpecs"></ul>
+  </div>
+</div>
+
+<!-- Cart Script -->
+<script src="Cart.js"></script>
+<!-- Page Interactions (Filters + Quick View + Add to Cart) -->
+<script>
+  // Equipment elements
+  const equipmentButtons = document.querySelectorAll(".equipment-add");
+  const filterButtons = document.querySelectorAll(".equipment-filter");
+  const equipmentCards = document.querySelectorAll(".equipment-tools-grid .card[data-category]");
+  const quickButtons = document.querySelectorAll(".equipment-quick");
+  const quickModal = document.getElementById("equipmentQuickView");
+  const quickModalClose = document.querySelector(".equipment-modal__close");
+  const quickModalImage = document.getElementById("equipmentModalImage");
+  const quickModalTitle = document.getElementById("equipmentModalTitle");
+  const quickModalBest = document.getElementById("equipmentModalBest");
+  const quickModalTip = document.getElementById("equipmentModalTip");
+  const quickModalSpecs = document.getElementById("equipmentModalSpecs");
+  const quickModalFocusableSelector =
+    'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])';
+  let lastQuickTrigger = null;
+
+  // Quick view details for each equipment item
+  const quickViewDetails = {
+    "Espresso Machine": {
+      image: "Images/Expresso%20Machine.jpg",
+      alt: "Espresso machine on counter",
+      best: "Best for: Rich cafe-style espresso shots.",
+      tip: "Tip: Pre-heat your cup before extraction for better crema texture.",
+      specs: ["Pressure: 15 bar", "Water tank: 1.6L", "Warm-up: ~45 seconds"]
+    },
+    "French Press": {
+      image: "Images/French%20Press.jpg",
+      alt: "French press brewing coffee",
+      best: "Best for: Bold and full-bodied coffee.",
+      tip: "Tip: Use a coarse grind and press gently to avoid bitterness.",
+      specs: ["Capacity: 34 oz", "Brew method: Immersion", "Material: Heat-safe glass"]
+    },
+    "Pour Over Kit": {
+      image: "Images/Pour%20Over%20Kit.jpg",
+      alt: "Pour over brewing kit",
+      best: "Best for: Clean, delicate flavours.",
+      tip: "Tip: Keep water around 92-96 C and pour in slow circles.",
+      specs: ["Brew time: 4-5 min", "Filter type: Paper", "Serving size: 1-2 cups"]
+    },
+    "Coffee Grinder": {
+      image: "Images/coffee%20grinder.jpg",
+      alt: "Coffee grinder with beans",
+      best: "Best for: Freshness and flavour control.",
+      tip: "Tip: Adjust grind size per brew method for balanced extraction.",
+      specs: ["Grind range: Coarse-Fine", "Burr style: Conical", "Capacity: 250g"]
+    }
+  };
+
+  // Add to cart behavior
+  if (typeof addToCart === "function") {
+    equipmentButtons.forEach((button) => {
+      button.addEventListener("click", function () {
+        addToCart(this.dataset.product);
+      });
+    });
+  }
+
+  // Filter behavior
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", function () {
+      const selectedFilter = this.dataset.filter;
+
+      filterButtons.forEach((item) => item.classList.remove("equipment-filter--active"));
+      this.classList.add("equipment-filter--active");
+
+      equipmentCards.forEach((card) => {
+        const shouldShow = selectedFilter === "all" || card.dataset.category === selectedFilter;
+        card.classList.toggle("is-hidden", !shouldShow);
+      });
+    });
+  });
+
+  const getQuickFocusableElements = () => {
+    if (!quickModal) {
+      return [];
+    }
+    return Array.from(quickModal.querySelectorAll(quickModalFocusableSelector)).filter(
+      (element) => !element.hasAttribute("hidden")
+    );
+  };
+
+  // Quick view close helper
+  const closeQuickView = () => {
+    if (!quickModal) {
+      return;
+    }
+    quickModal.classList.remove("is-open");
+    quickModal.setAttribute("aria-hidden", "true");
+    if (lastQuickTrigger && typeof lastQuickTrigger.focus === "function") {
+      lastQuickTrigger.focus();
+    }
+  };
+
+  // Quick view open behavior
+  quickButtons.forEach((button) => {
+    button.addEventListener("click", function () {
+      const productName = this.dataset.product;
+      const details = quickViewDetails[productName];
+
+      if (!details || !quickModal || !quickModalImage || !quickModalTitle || !quickModalBest || !quickModalTip || !quickModalSpecs) {
+        return;
+      }
+
+      quickModalImage.src = details.image;
+      quickModalImage.alt = details.alt;
+      quickModalTitle.textContent = productName;
+      quickModalBest.textContent = details.best;
+      quickModalTip.textContent = details.tip;
+      quickModalSpecs.innerHTML = details.specs.map((spec) => `<li>${spec}</li>`).join("");
+      lastQuickTrigger = this;
+
+      quickModal.classList.add("is-open");
+      quickModal.setAttribute("aria-hidden", "false");
+
+      const focusableElements = getQuickFocusableElements();
+      if (focusableElements.length) {
+        focusableElements[0].focus();
+      } else if (quickModalClose) {
+        quickModalClose.focus();
+      }
+    });
+  });
+
+  // Quick view close button
+  if (quickModalClose) {
+    quickModalClose.addEventListener("click", closeQuickView);
+  }
+
+  // Close modal when clicking outside dialog
+  if (quickModal) {
+    quickModal.addEventListener("click", function (event) {
+      if (event.target === quickModal) {
+        closeQuickView();
+      }
+    });
+  }
+
+  // Close modal on Escape key
+  document.addEventListener("keydown", function (event) {
+    if (!quickModal || !quickModal.classList.contains("is-open")) {
+      return;
+    }
+
+    if (event.key === "Escape") {
+      closeQuickView();
+      return;
+    }
+
+    if (event.key !== "Tab") {
+      return;
+    }
+
+    const focusableElements = getQuickFocusableElements();
+    if (!focusableElements.length) {
+      event.preventDefault();
+      return;
+    }
+
+    const firstElement = focusableElements[0];
+    const lastElement = focusableElements[focusableElements.length - 1];
+
+    if (event.shiftKey && document.activeElement === firstElement) {
+      event.preventDefault();
+      lastElement.focus();
+      return;
+    }
+
+    if (!event.shiftKey && document.activeElement === lastElement) {
+      event.preventDefault();
+      firstElement.focus();
+    }
+  });
+</script>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h2>Bean Boutique</h2>
+      <p><a href="about.html">About us</a></p>
+    </div>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>Location</h3>
+        <p>123 Cherry Street</p>
+        <p>New York, NY 12345</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>email@beanboutique.com</p>
+        <p>(555) 555-5555</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Navigation Script -->
+<script src="nav.js"></script>
+</body>
+</html>

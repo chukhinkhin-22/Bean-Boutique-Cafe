@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Bean Boutique logo</title>
+  <desc id="desc">A rounded badge with a stylized coffee bean and leaf.</desc>
+  <defs>
+    <linearGradient id="badge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8f3ea" />
+      <stop offset="100%" stop-color="#ead7bc" />
+    </linearGradient>
+    <linearGradient id="bean" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7b5f4a" />
+      <stop offset="100%" stop-color="#4a321f" />
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#badge)" stroke="#6a4a32" stroke-width="4" />
+
+  <ellipse cx="60" cy="67" rx="24" ry="31" fill="url(#bean)" transform="rotate(-8 60 67)" />
+  <path d="M56 40c-8 11-12 26-8 43 2 11 7 19 14 25" fill="none" stroke="#d9bda1" stroke-linecap="round" stroke-width="4" />
+
+  <path d="M60 22c9 0 17 5 21 13-8 4-17 4-25-1 1-5 2-9 4-12z" fill="#a3b183" stroke="#6b7a54" stroke-width="2" />
+  <circle cx="37" cy="42" r="4" fill="#a3b183" opacity=".9" />
+  <circle cx="83" cy="38" r="3" fill="#a3b183" opacity=".75" />
+</svg>

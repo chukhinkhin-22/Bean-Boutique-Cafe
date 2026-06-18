@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Document Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Selection</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Main Navigation -->
+<nav>   
+  <a href="home.html">Home</a>
+  <a href="coffee.html" aria-current="page">Coffee Blends</a>
+  <a href="equipment.html">Equipment</a>
+  <a href="events.html">Events</a>
+  <a href="cart.html">Cart</a>
+  <a href="offers.html">Offers</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<!-- Hero Header -->
+<header class="coffee-selection">
+  <div class="hero-text">
+    <h1>Our Coffee Selection</h1>
+    <p>Unique blends, tasting notes, and brewing joy.</p>
+  </div>
+</header>
+
+<!-- Coffee Catalog + Search -->
+<section class="coffee-catalog">
+  <h2 class="sr-only">Coffee Blend Catalog</h2>
+  <!-- Catalog Search Input -->
+  <input id="searchBox" type="search" placeholder="Search coffee..." aria-label="Search coffee blends">
+
+  <!-- Coffee Product Grid -->
+  <div class="card-grid" id="coffeeList">
+    <div class="card" data-name="sunrise blend">
+      <img src="Images/Coffee2.avif" alt="Sunrise Blend coffee pack">
+      <h3>Sunrise Blend</h3>
+      <p>Tasting: caramel + citrus</p>
+      <div class="price">
+        <span class="price-original">$16.00</span>
+        <span class="price-sale">$12.00</span>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card" data-name="midnight roast">
+      <img src="Images/Cofffee1.avif" alt="Midnight Roast beans in cup">
+      <h3>Midnight Roast</h3>
+      <p>Tasting: dark cocoa + toasted almond</p>
+      <div class="price">
+        <span class="price-regular">$15.00</span>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card" data-name="ethiopian bloom">
+      <img src="Images/Coffee3.avif" alt="Ethiopian Bloom coffee pack">
+      <h3>Ethiopian Bloom</h3>
+      <p>Tasting: jasmine + berry</p>
+      <div class="price">
+        <span class="price-regular">$17.00</span>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card" data-name="velvet mocha">
+      <img src="Images/Coffee4.avif" alt="Velvet Mocha blend in scoop">
+      <h3>Velvet Mocha</h3>
+      <p>Tasting: milk chocolate + hazelnut</p>
+      <div class="price">
+        <span class="price-original">$18.00</span>
+        <span class="price-sale">$14.00</span>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card" data-name="house espresso">
+      <img src="Images/Coffee5.avif" alt="House Espresso coffee pack">
+      <h3>House Espresso</h3>
+      <p>Tasting: dark chocolate + spice</p>
+      <div class="price">
+        <span class="price-regular">$14.00</span>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card" data-name="citrus peak">
+      <img src="Images/Coffee6.avif" alt="Citrus Peak beans close-up">
+      <h3>Citrus Peak</h3>
+      <p>Tasting: orange zest + honey</p>
+      <div class="price">
+        <span class="price-regular">$15.50</span>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card" data-name="hazelnut comfort">
+      <img src="Images/Coffee7.avif" alt="Hazelnut Comfort coffee pack">
+      <h3>Hazelnut Comfort</h3>
+      <p>Tasting: roasted nut + caramel cream</p>
+      <div class="price">
+        <span class="price-regular">$13.50</span>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+    <div class="card" data-name="rainforest decaf">
+      <img src="Images/Coffee8.avif" alt="Rainforest Decaf beans">
+      <h3>Rainforest Decaf</h3>
+      <p>Tasting: cocoa nib + maple</p>
+      <div class="price">
+        <span class="price-regular">$13.00</span>
+      </div>
+      <button>Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Equipment Promo -->
+<section class="coffee-equipment-promo" aria-label="Equipment promotion">
+  <div class="coffee-equipment-promo__content">
+    <p class="coffee-equipment-promo__eyebrow">Brew Better At Home</p>
+    <h2>Pair Your Blend With the Right Equipment</h2>
+    <p>
+      Unlock the full flavor of your favorite beans with pro-quality grinders,
+      espresso machines, and manual brew kits curated by Bean Boutique.
+    </p>
+    <a class="coffee-equipment-promo__cta" href="equipment.html">Explore Equipment</a>
+  </div>
+  <div class="coffee-equipment-promo__media">
+    <img src="Images/brewing%20equipment.jpg" alt="Coffee brewing tools and equipment">
+  </div>
+</section>
+
+<!-- Customer Testimonials -->
+<section class="testimonial-section">
+  <div class="testimonial-inner">
+    <h2>What Our Customer Says</h2>
+
+    <div class="testimonial-wrap">
+      <button class="testimonial-nav" aria-label="Previous testimonial">&#8592;</button>
+
+      <div class="testimonial-card" id="testimonialCard">
+        <div class="testimonial-avatar">
+          <img id="testimonialAvatarImage" src="Images/pfp.jpg" alt="Portrait of Shalima Hayden">
+        </div>
+        <p class="testimonial-text" id="testimonialText">
+          I have tested Bean Boutique coffee many times. Really amazing to me. The
+          combination was very good. One thing is to serve extraordinary coffee
+          with Bean Boutique. I will order from Bean Boutique for any of my coffee needs.
+        </p>
+        <div class="testimonial-stars" id="testimonialStars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="testimonial-name" id="testimonialName">Shalima Hayden</div>
+      </div>
+
+      <button class="testimonial-nav" aria-label="Next testimonial">&#8594;</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Review Submission Section -->
+<section class="review-section">
+  <div class="review-content">
+    <div class="review-intro">
+      <p class="review-intro__eyebrow">Your Voice Matters</p>
+      <h2>Write yours</h2>
+      <p>
+        Tell us what you brewed, what flavors stood out, and what we can improve
+        for your next cup.
+      </p>
+      <div class="review-intro__chips" aria-hidden="true">
+        <span>Flavor Notes</span>
+        <span>Freshness</span>
+        <span>Brew Experience</span>
+      </div>
+    </div>
+
+    <form class="review-form" action="#" method="post">
+      <label for="reviewText">Your Review</label>
+      <textarea id="reviewText" name="reviewText" placeholder="Share aroma, flavor notes, and your overall experience"></textarea>
+
+      <div class="review-form__row">
+        <div class="review-form__field">
+          <label for="reviewName">Name</label>
+          <input id="reviewName" name="reviewName" type="text" placeholder="Your name">
+        </div>
+
+        <div class="review-form__field">
+          <span class="review-form__field-label">Rating</span>
+          <fieldset class="review-stars" id="reviewRating">
+            <legend class="sr-only">Select a rating</legend>
+            <input type="radio" id="star5" name="reviewRating" value="5" required>
+            <label for="star5"><span class="sr-only">5 stars</span>&#9733;</label>
+
+            <input type="radio" id="star4" name="reviewRating" value="4">
+            <label for="star4"><span class="sr-only">4 stars</span>&#9733;</label>
+
+            <input type="radio" id="star3" name="reviewRating" value="3">
+            <label for="star3"><span class="sr-only">3 stars</span>&#9733;</label>
+
+            <input type="radio" id="star2" name="reviewRating" value="2">
+            <label for="star2"><span class="sr-only">2 stars</span>&#9733;</label>
+
+            <input type="radio" id="star1" name="reviewRating" value="1">
+            <label for="star1"><span class="sr-only">1 star</span>&#9733;</label>
+          </fieldset>
+        </div>
+      </div>
+
+      <button type="submit">Submit Review</button>
+    </form>
+  </div>
+</section>
+
+<!-- Review Thank You Modal -->
+<div class="review-modal" id="reviewThankYouModal" aria-hidden="true">
+  <div class="review-modal__box" role="dialog" aria-modal="true" aria-labelledby="reviewModalTitle">
+    <button class="review-modal__close" type="button" aria-label="Close popup">&times;</button>
+    <p id="reviewModalTitle">Thank you for your review!</p><br>
+    <p> We appreciate our customers feedback and looking for more ares to improve for the best of the best. </p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h2>Bean Boutique</h2>
+      <p>About us</p>
+    </div>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>Location</h3>
+        <p>123 Cherry Street</p>
+        <p>New York, NY 12345</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>email@beanboutique.com</p>
+        <p>(555) 555-5555</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Global Scripts -->
+<script src="nav.js"></script>
+<script src="Cart.js"></script>
+<script src="Search.js"></script>
+
+<!-- Page Interactions (Testimonials + Review Modal) -->
+<script>
+  // Testimonial elements and controls
+  const testimonialCard = document.getElementById("testimonialCard");
+  const testimonialAvatarImage = document.getElementById("testimonialAvatarImage");
+  const testimonialText = document.getElementById("testimonialText");
+  const testimonialStars = document.getElementById("testimonialStars");
+  const testimonialName = document.getElementById("testimonialName");
+  const previousTestimonialButton = document.querySelector('.testimonial-nav[aria-label="Previous testimonial"]');
+  const nextTestimonialButton = document.querySelector('.testimonial-nav[aria-label="Next testimonial"]');
+
+  // Testimonial data source
+  const testimonials = [
+    {
+      name: "Shalima Hayden",
+      text: "I have tested Bean Boutique coffee many times. Really amazing to me. The combination was very good. One thing is to serve extraordinary coffee with Bean Boutique. I will order from Bean Boutique for any of my coffee needs.",
+      stars: 5,
+      image: "Images/pfp.jpg",
+      alt: "Portrait of Shalima Hayden"
+    },
+    {
+      name: "Daniel Moss",
+      text: "The Sunrise Blend completely changed my morning routine. The aroma is rich, the taste is balanced, and delivery was fast. Every bag feels fresh and premium.",
+      stars: 5,
+      image: "Images/pfp.jpg",
+      alt: "Portrait of Daniel Moss"
+    },
+    {
+      name: "Leah Brooks",
+      text: "I joined one of the tasting workshops and loved how friendly the team was. They helped me find a blend that matches my pour-over setup perfectly.",
+      stars: 4,
+      image: "Images/pfp.jpg",
+      alt: "Portrait of Leah Brooks"
+    }
+  ];
+
+  // Testimonial state
+  let testimonialIndex = 0;
+  let isAnimatingTestimonial = false;
+
+  // Render current testimonial
+  const renderTestimonial = (index) => {
+    const entry = testimonials[index];
+    testimonialAvatarImage.src = entry.image;
+    testimonialAvatarImage.alt = entry.alt;
+    testimonialText.textContent = entry.text;
+    testimonialStars.innerHTML = "&#9733;".repeat(entry.stars);
+    testimonialName.textContent = entry.name;
+  };
+
+  // Enable/disable nav buttons during animation
+  const lockTestimonialButtons = (isLocked) => {
+    previousTestimonialButton.disabled = isLocked;
+    nextTestimonialButton.disabled = isLocked;
+  };
+
+  // Animate testimonial transition
+  const animateTestimonialChange = (direction) => {
+    if (
+      isAnimatingTestimonial ||
+      !testimonialCard ||
+      !previousTestimonialButton ||
+      !nextTestimonialButton
+    ) {
+      return;
+    }
+
+    isAnimatingTestimonial = true;
+    lockTestimonialButtons(true);
+
+    const outClass = direction === "next"
+      ? "testimonial-card--slide-out-left"
+      : "testimonial-card--slide-out-right";
+    const inClass = direction === "next"
+      ? "testimonial-card--slide-in-right"
+      : "testimonial-card--slide-in-left";
+
+    testimonialCard.classList.remove(
+      "testimonial-card--slide-out-left",
+      "testimonial-card--slide-out-right",
+      "testimonial-card--slide-in-left",
+      "testimonial-card--slide-in-right"
+    );
+    testimonialCard.classList.add(outClass);
+
+    window.setTimeout(() => {
+      if (direction === "next") {
+        testimonialIndex = (testimonialIndex + 1) % testimonials.length;
+      } else {
+        testimonialIndex = (testimonialIndex - 1 + testimonials.length) % testimonials.length;
+      }
+
+      renderTestimonial(testimonialIndex);
+
+      testimonialCard.classList.remove(outClass);
+      testimonialCard.classList.add(inClass);
+
+      window.setTimeout(() => {
+        testimonialCard.classList.remove(inClass);
+        isAnimatingTestimonial = false;
+        lockTestimonialButtons(false);
+      }, 260);
+    }, 220);
+  };
+
+  // Bind testimonial events
+  if (previousTestimonialButton && nextTestimonialButton && testimonialCard) {
+    previousTestimonialButton.addEventListener("click", function () {
+      animateTestimonialChange("prev");
+    });
+
+    nextTestimonialButton.addEventListener("click", function () {
+      animateTestimonialChange("next");
+    });
+
+    renderTestimonial(testimonialIndex);
+  }
+
+  // Review form and modal elements
+  const reviewForm = document.querySelector(".review-form");
+  const reviewModal = document.getElementById("reviewThankYouModal");
+  const closeModalButton = document.querySelector(".review-modal__close");
+  const reviewModalFocusableSelector =
+    'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])';
+  let lastReviewFocusedElement = null;
+
+  const getReviewFocusableElements = () =>
+    Array.from(reviewModal.querySelectorAll(reviewModalFocusableSelector)).filter(
+      (element) => !element.hasAttribute("hidden")
+    );
+
+  const openReviewModal = () => {
+    lastReviewFocusedElement = document.activeElement;
+    reviewModal.classList.add("is-open");
+    reviewModal.setAttribute("aria-hidden", "false");
+
+    const focusableElements = getReviewFocusableElements();
+    if (focusableElements.length) {
+      focusableElements[0].focus();
+    } else {
+      closeModalButton.focus();
+    }
+  };
+
+  // Close review modal helper
+  const closeReviewModal = () => {
+    reviewModal.classList.remove("is-open");
+    reviewModal.setAttribute("aria-hidden", "true");
+    if (lastReviewFocusedElement && typeof lastReviewFocusedElement.focus === "function") {
+      lastReviewFocusedElement.focus();
+    }
+  };
+
+  // Bind review form and modal events
+  if (reviewForm && reviewModal && closeModalButton) {
+    reviewForm.addEventListener("submit", function (event) {
+      event.preventDefault();
+      openReviewModal();
+      reviewForm.reset();
+    });
+
+    closeModalButton.addEventListener("click", closeReviewModal);
+
+    reviewModal.addEventListener("click", function (event) {
+      if (event.target === reviewModal) {
+        closeReviewModal();
+      }
+    });
+
+    document.addEventListener("keydown", function (event) {
+      if (!reviewModal.classList.contains("is-open")) {
+        return;
+      }
+
+      if (event.key === "Escape") {
+        closeReviewModal();
+        return;
+      }
+
+      if (event.key !== "Tab") {
+        return;
+      }
+
+      const focusableElements = getReviewFocusableElements();
+      if (!focusableElements.length) {
+        event.preventDefault();
+        return;
+      }
+
+      const firstElement = focusableElements[0];
+      const lastElement = focusableElements[focusableElements.length - 1];
+
+      if (event.shiftKey && document.activeElement === firstElement) {
+        event.preventDefault();
+        lastElement.focus();
+        return;
+      }
+
+      if (!event.shiftKey && document.activeElement === lastElement) {
+        event.preventDefault();
+        firstElement.focus();
+      }
+    });
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Document Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Shopping Cart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Main Navigation -->
+<nav>
+  <a href="home.html">Home</a>
+  <a href="coffee.html">Coffee</a>
+  <a href="equipment.html">Equipment</a>
+  <a href="events.html">Events</a>
+  <a href="cart.html" aria-current="page">Cart</a>
+  <a href="offers.html">Offers</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<!-- Hero Header -->
+<header class="cart-hero">
+  <div class="cart-hero__content">
+    <p class="cart-hero__eyebrow">Bean Boutique Checkout</p>
+    <h1>Your Cart</h1>
+    <p>Your favorite blends and tools, ready for your next cozy brew ritual.</p>
+  </div>
+</header>
+
+<!-- Cart Items + Order Summary -->
+<section class="cart-page" aria-labelledby="cartHeading">
+  <div class="cart-page__grid">
+    <div class="cart-panel card">
+      <div class="cart-panel__top">
+        <h2 id="cartHeading">Items in Your Basket</h2>
+        <a class="cart-panel__shop-link" href="coffee.html">Continue Shopping</a>
+      </div>
+
+      <div id="cartItems" class="cart-items" aria-live="polite"></div>
+
+      <div class="cart-panel__actions">
+        <button class="cart-clear-button" type="button" onclick="clearCart()">Clear Cart</button>
+      </div>
+    </div>
+
+    <aside class="cart-summary card" aria-label="Order summary">
+      <h3>Order Summary</h3>
+      <div class="cart-summary__row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotalValue">$0.00</strong>
+      </div>
+      <div class="cart-summary__row">
+        <span>Shipping</span>
+        <strong id="cartShippingValue">$0.00</strong>
+      </div>
+      <div class="cart-summary__row cart-summary__row--discount" id="cartDiscountRow">
+        <span>Discount</span>
+        <strong id="cartDiscountValue">-$0.00</strong>
+      </div>
+      <div class="cart-summary__row cart-summary__row--total">
+        <span>Total</span>
+        <strong id="cartTotalValue">$0.00</strong>
+      </div>
+
+      <form class="cart-coupon" id="cartCouponForm">
+        <label class="cart-coupon__label" for="cartCouponCode">Coupon Code</label>
+        <div class="cart-coupon__controls">
+          <input id="cartCouponCode" type="text" placeholder="Enter code" autocomplete="off">
+          <button id="applyCouponButton" type="submit">Apply</button>
+        </div>
+        <p class="cart-coupon__status" id="cartCouponStatus" aria-live="polite"></p>
+      </form>
+
+      <p class="cart-summary__note">Shipping is free for orders over $60.</p>
+      <button class="cart-checkout-button" id="checkoutButton" type="button">Proceed to Checkout</button>
+    </aside>
+  </div>
+</section>
+
+<!-- Cart Script -->
+<script src="Cart.js"></script>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h2>Bean Boutique</h2>
+      <p><a href="about.html">About us</a></p>
+    </div>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>Location</h3>
+        <p>123 Cherry Street</p>
+        <p>New York, NY 12345</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>email@beanboutique.com</p>
+        <p>(555) 555-5555</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Navigation Script -->
+<script src="nav.js"></script>
+</body>
+</html>

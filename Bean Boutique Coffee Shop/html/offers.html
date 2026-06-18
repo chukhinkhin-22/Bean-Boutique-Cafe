@@ -1,0 +1,215 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<!-- Document Head -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Boutique | Offers</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="offers-page">
+
+<!-- Main Navigation -->
+<nav>
+  <a href="home.html">Home</a>
+  <a href="coffee.html">Coffee Blends</a>
+  <a href="equipment.html">Equipment</a>
+  <a href="events.html">Events</a>
+  <a href="cart.html">Cart</a>
+  <a href="offers.html" aria-current="page">Offers</a>
+  <a href="about.html">About Us</a>
+</nav>
+
+<!-- Hero Header -->
+<header class="offers-hero">
+  <div class="offers-hero__content">
+    <p class="offers-hero__eyebrow">Bean Boutique Member Perks</p>
+    <h1>Special Offers and Subscription Plans</h1>
+    <p class="offers-hero__lead">
+      Claim your deal, apply the code in cart, and unlock premium coffee perks all month.
+    </p>
+    <a class="offers-hero__cta" href="#offers-deals">See Active Deals</a>
+  </div>
+  <div class="offers-hero__media">
+    <img src="Images/OffersHeader.jpg" alt="Coffee bags and brewing tools on display">
+  </div>
+</header>
+
+<!-- Offer Announcement Strip -->
+<section class="offers-announce" aria-label="Offer validity and urgency">
+  <p><strong>Spring 2026 Offers:</strong> Valid through June 30, 2026. Limited redemptions each week.</p>
+  <a href="cart.html">Start Your Order</a>
+</section>
+
+<!-- Current Deals Section -->
+<section class="offers-deals" id="offers-deals">
+  <h2>Current Promotions</h2>
+  <p class="offers-deals__intro">Only one coupon can be active at a time. Claim a code below and head to cart to use it.</p>
+
+  <div class="offers-grid">
+    <article class="offers-deal-card">
+      <p class="offers-deal-card__tag">New Customer</p>
+      <h3>Welcome 10% Off</h3>
+      <p>Start your first Bean Boutique order with a simple savings boost.</p>
+      <p class="offers-deal-card__fit"><strong>Best for:</strong> first-time orders under $50.</p>
+      <p class="offers-deal-card__example">Example: Spend $28 and save $2.80.</p>
+      <p class="offers-deal-card__code">Code: <strong>WELCOME10</strong></p>
+      <ul class="offers-deal-card__terms-list">
+        <li>Valid on all items</li>
+        <li>One active code per order</li>
+        <li>Online checkout only</li>
+      </ul>
+      <div class="offers-deal-card__actions">
+        <button class="offers-claim-button" type="button" data-code="WELCOME10">Claim Code</button>
+        <a href="cart.html">Use in Cart</a>
+      </div>
+      <p class="offers-deal-card__status" aria-live="polite"></p>
+    </article>
+
+    <article class="offers-deal-card">
+      <p class="offers-deal-card__tag">Bundle Deal</p>
+      <h3>Bean Bundle 20% Off</h3>
+      <p>Stock up for the week and save more when your cart reaches $45.</p>
+      <p class="offers-deal-card__fit"><strong>Best for:</strong> medium-to-large bean restocks.</p>
+      <p class="offers-deal-card__example">Example: Spend $60 and save $12.</p>
+      <p class="offers-deal-card__code">Code: <strong>BEANBUNDLE20</strong></p>
+      <ul class="offers-deal-card__terms-list">
+        <li>Minimum subtotal: $45</li>
+        <li>Coffee blends and beans eligible</li>
+        <li>Cannot stack with other coupons</li>
+      </ul>
+      <div class="offers-deal-card__actions">
+        <button class="offers-claim-button" type="button" data-code="BEANBUNDLE20">Claim Code</button>
+        <a href="cart.html">Use in Cart</a>
+      </div>
+      <p class="offers-deal-card__status" aria-live="polite"></p>
+    </article>
+
+    <article class="offers-deal-card">
+      <p class="offers-deal-card__tag">Gear Bonus</p>
+      <h3>Equipment 15% Off</h3>
+      <p>Upgrade your setup with a premium discount on larger gear orders.</p>
+      <p class="offers-deal-card__fit"><strong>Best for:</strong> home barista setup upgrades.</p>
+      <p class="offers-deal-card__example">Example: Spend $140 and save $21.</p>
+      <p class="offers-deal-card__code">Code: <strong>GEAR15</strong></p>
+      <ul class="offers-deal-card__terms-list">
+        <li>Minimum subtotal: $100</li>
+        <li>Equipment category only</li>
+        <li>Limited to 1 redemption per order</li>
+      </ul>
+      <div class="offers-deal-card__actions">
+        <button class="offers-claim-button" type="button" data-code="GEAR15">Claim Code</button>
+        <a href="cart.html">Use in Cart</a>
+      </div>
+      <p class="offers-deal-card__status" aria-live="polite"></p>
+    </article>
+  </div>
+</section>
+
+<!-- How It Works Steps -->
+<section class="offers-steps" aria-label="How offers work">
+  <article>
+    <h3>1. Claim a Code</h3>
+    <p>Pick the promotion that matches your order.</p>
+  </article>
+  <article>
+    <h3>2. Add Your Items</h3>
+    <p>Choose your blends and equipment favorites.</p>
+  </article>
+  <article>
+    <h3>3. Checkout and Save</h3>
+    <p>Apply the code in cart and enjoy the discount.</p>
+  </article>
+</section>
+
+<!-- Customer Proof -->
+<section class="offers-proof" aria-label="Customer proof">
+  <p class="offers-proof__score">4.9/5 average rating from 1,200+ verified coffee lovers</p>
+  <blockquote>
+    "The offers are clear, easy to apply, and the quality is always excellent. Bean Boutique became our weekly coffee ritual."
+  </blockquote>
+  <p class="offers-proof__person">Mia R. - Yangon</p>
+</section>
+
+<!-- Subscription Plans -->
+<section class="offers-subscriptions">
+  <h2>Coffee Subscription Plans</h2>
+
+  <div class="offers-subscriptions__grid">
+    <article class="offers-plan-card">
+      <h3>Basic Brew</h3>
+      <p class="offers-plan-card__price">$19<span>/month</span></p>
+      <p class="offers-plan-card__meta">1 bag per month</p>
+      <p>Perfect for casual coffee drinkers who want fresh monthly delivery.</p>
+      <p class="offers-plan-card__benefit">Includes: 5% member discount</p>
+      <a href="cart.html">Choose Plan</a>
+    </article>
+
+    <article class="offers-plan-card offers-plan-card--featured">
+      <p class="offers-plan-card__badge">Most Popular</p>
+      <h3>Coffee Enthusiast</h3>
+      <p class="offers-plan-card__price">$34<span>/month</span></p>
+      <p class="offers-plan-card__meta">2 bags per month</p>
+      <p>Great for daily brewers who want rotation, variety, and freshness.</p>
+      <p class="offers-plan-card__benefit">Includes: free samples + early blend access</p>
+      <a href="cart.html">Choose Plan</a>
+    </article>
+
+    <article class="offers-plan-card">
+      <h3>Roaster VIP</h3>
+      <p class="offers-plan-card__price">$59<span>/month</span></p>
+      <p class="offers-plan-card__meta">Weekly delivery</p>
+      <p>The full boutique experience for serious coffee lovers and hosts.</p>
+      <p class="offers-plan-card__benefit">Includes: event invites + premium roast drops</p>
+      <a href="cart.html">Choose Plan</a>
+    </article>
+  </div>
+</section>
+
+<!-- Offers FAQ -->
+<section class="offers-faq" aria-label="Offers frequently asked questions">
+  <h2>Offer FAQ</h2>
+
+  <details>
+    <summary>Can I use more than one coupon on the same order?</summary>
+    <p>No. Only one coupon code can be active per order at checkout.</p>
+  </details>
+
+  <details>
+    <summary>Do offer codes expire?</summary>
+    <p>Yes. Current spring offers are valid through June 30, 2026, unless ended earlier.</p>
+  </details>
+
+  <details>
+    <summary>Can subscription plans use coupon codes?</summary>
+    <p>Subscription pricing is already discounted, so coupons apply to regular cart purchases only.</p>
+  </details>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <h2>Bean Boutique</h2>
+      <p><a href="about.html">About us</a></p>
+    </div>
+    <div class="footer-columns">
+      <div class="footer-col">
+        <h3>Location</h3>
+        <p>123 Cherry Street</p>
+        <p>New York, NY 12345</p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p>email@beanboutique.com</p>
+        <p>(555) 555-5555</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Page Scripts -->
+<script src="offers.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>
